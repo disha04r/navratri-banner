@@ -1,0 +1,222 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700&display=swap');
+  body {
+    margin: 0;
+    background: #f8f5f2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 32px 24px;
+    box-sizing: border-box;
+  }
+  .preview-label {
+    font-family: 'Nunito', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #a0856a;
+    margin-bottom: 14px;
+    opacity: 0.8;
+  }
+  .banner-container {
+    width: 100%;
+    max-width: 860px;
+  }
+  .banner-wrap {
+    background: linear-gradient(135deg, #c0392b 0%, #922b21 40%, #7b241c 70%, #5b1010 100%);
+    border-radius: 18px;
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+    min-height: 200px;
+    font-family: 'Nunito', sans-serif;
+  }
+  .gold-border {
+    position: absolute; inset: 0;
+    border-radius: 18px;
+    border: 2.5px solid rgba(255,215,80,0.45);
+    pointer-events: none;
+    z-index: 5;
+  }
+  .deco-circle {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255,200,50,0.07);
+    pointer-events: none;
+  }
+  .inner {
+    position: relative;
+    z-index: 2;
+    padding: 36px 44px 36px 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .left-section { flex: 1 1 260px; }
+  .tag-pill {
+    display: inline-block;
+    background: rgba(255,215,60,0.18);
+    border: 1px solid rgba(255,215,60,0.5);
+    color: #FFD54F;
+    font-size: 11px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+  }
+  .main-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.15;
+    margin: 0 0 6px 0;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  }
+  .main-heading span {
+    color: #FFD54F;
+  }
+  .sub-text {
+    font-size: 14px;
+    color: rgba(255,255,255,0.75);
+    font-weight: 400;
+    margin-bottom: 28px;
+    line-height: 1.5;
+  }
+  .shop-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #FFD54F;
+    color: #7b1010;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    padding: 13px 32px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    letter-spacing: 0.3px;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(255, 213, 79, 0.4);
+  }
+  .shop-btn:hover {
+    background: #ffe066;
+    transform: scale(1.04);
+    box-shadow: 0 0 15px rgba(255, 213, 79, 0.7);
+  }
+  .shop-btn svg { width: 17px; height: 17px; }
+  .right-section {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    flex: 0 0 auto;
+  }
+  .diya-svg { width: 130px; opacity: 0.97; }
+  .petal-row {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    pointer-events: none;
+    z-index: 1;
+  }
+  @media (max-width: 768px) {
+    .inner {
+      flex-direction: column;
+      text-align: center;
+      padding: 28px 24px;
+    }
+    .right-section {
+      justify-content: center;
+    }
+    .main-heading {
+      font-size: 26px;
+    }
+  }
+</style>
+
+<div class="banner-container">
+<div class="banner-wrap">
+  <div class="gold-border"></div>
+  <div class="deco-circle" style="width:320px;height:320px;top:-80px;right:-60px;"></div>
+  <div class="deco-circle" style="width:180px;height:180px;bottom:-60px;left:-40px;"></div>
+
+  <div class="inner">
+    <div class="left-section">
+      <div class="tag-pill">✦ Navratri Special</div>
+      <div class="main-heading">Pooja Kits for<br><span>Every Ritual</span></div>
+      <div class="sub-text">Everything you need — from aarti essentials<br>to Kanjak offerings, all in one place.</div>
+      <a class="shop-btn" href="#">
+        Shop Now
+        <svg viewBox="0 0 24 24" fill="none" stroke="#7b1010" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14M13 6l6 6-6 6"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="right-section">
+      <svg class="diya-svg" viewBox="0 0 120 130" xmlns="http://www.w3.org/2000/svg">
+        <!-- flame glow -->
+        <ellipse cx="60" cy="38" rx="12" ry="18" fill="rgba(255,200,50,0.18)"/>
+        <!-- flame -->
+        <path d="M60 14 C55 22, 48 30, 52 40 C54 46, 60 48, 60 48 C60 48, 66 46, 68 40 C72 30, 65 22, 60 14Z" fill="#FFD54F"/>
+        <path d="M60 22 C57 28, 54 33, 56 39 C57 42, 60 44, 60 44 C60 44, 63 42, 64 39 C66 33, 63 28, 60 22Z" fill="#FF8F00"/>
+        <ellipse cx="60" cy="44" rx="4" ry="5" fill="#fff" opacity="0.35"/>
+        <!-- wick -->
+        <rect x="59" y="46" width="2" height="6" rx="1" fill="#8D6E63"/>
+        <!-- diya body -->
+        <ellipse cx="60" cy="72" rx="32" ry="12" fill="#E65100"/>
+        <path d="M28 72 Q30 90 60 95 Q90 90 92 72 Z" fill="#BF360C"/>
+        <ellipse cx="60" cy="72" rx="32" ry="12" fill="none" stroke="#FFD54F" stroke-width="1.5" opacity="0.6"/>
+        <!-- oil surface -->
+        <ellipse cx="60" cy="68" rx="20" ry="7" fill="#FF8F00" opacity="0.7"/>
+        <ellipse cx="60" cy="67" rx="14" ry="4.5" fill="#FFD54F" opacity="0.5"/>
+        <!-- marigold petals around -->
+        <g opacity="0.85">
+          <ellipse cx="28" cy="80" rx="7" ry="4" fill="#FF6F00" transform="rotate(-30 28 80)"/>
+          <ellipse cx="22" cy="72" rx="7" ry="4" fill="#FFA000" transform="rotate(-60 22 72)"/>
+          <ellipse cx="92" cy="80" rx="7" ry="4" fill="#FF6F00" transform="rotate(30 92 80)"/>
+          <ellipse cx="98" cy="72" rx="7" ry="4" fill="#FFA000" transform="rotate(60 98 72)"/>
+          <ellipse cx="60" cy="98" rx="7" ry="4" fill="#FF6F00"/>
+          <ellipse cx="40" cy="95" rx="6" ry="3.5" fill="#FFA000" transform="rotate(-15 40 95)"/>
+          <ellipse cx="80" cy="95" rx="6" ry="3.5" fill="#FFA000" transform="rotate(15 80 95)"/>
+        </g>
+        <!-- sparkles -->
+        <circle cx="42" cy="30" r="2" fill="#FFD54F" opacity="0.7"/>
+        <circle cx="78" cy="25" r="1.5" fill="#FFD54F" opacity="0.6"/>
+        <circle cx="88" cy="45" r="1.2" fill="#FFD54F" opacity="0.5"/>
+        <circle cx="35" cy="50" r="1.2" fill="#FFD54F" opacity="0.5"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- scattered dots pattern -->
+  <svg style="position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:0.13" viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="20" cy="20" r="2.5" fill="#FFD54F"/>
+    <circle cx="80" cy="55" r="1.8" fill="#FFD54F"/>
+    <circle cx="150" cy="10" r="2" fill="#FFD54F"/>
+    <circle cx="220" cy="40" r="1.5" fill="#FFD54F"/>
+    <circle cx="300" cy="15" r="2.2" fill="#FFD54F"/>
+    <circle cx="370" cy="60" r="1.6" fill="#FFD54F"/>
+    <circle cx="450" cy="20" r="2" fill="#FFD54F"/>
+    <circle cx="530" cy="50" r="1.8" fill="#FFD54F"/>
+    <circle cx="580" cy="10" r="2.3" fill="#FFD54F"/>
+    <circle cx="50" cy="170" r="2" fill="#FFD54F"/>
+    <circle cx="120" cy="185" r="1.5" fill="#FFD54F"/>
+    <circle cx="200" cy="160" r="2.2" fill="#FFD54F"/>
+    <circle cx="490" cy="175" r="1.8" fill="#FFD54F"/>
+    <circle cx="560" cy="165" r="2" fill="#FFD54F"/>
+</div>
+</div>
